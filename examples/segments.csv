@@ -1,0 +1,14 @@
+participant,segment_id,text,codes
+P01,1,"The first thing I do is put the photo into Google image search. If it shows up on a model's page, I'm out.",reverse image search
+P01,2,"I also look for them on Instagram, but honestly it feels a bit like stalking, so I don't tell them.",cross-platform check;fear of offending
+P01,3,"When he asked to continue on Telegram after two days, something felt wrong.",moving to messenger;gut feeling
+P02,4,"I can't explain it. The messages were too perfect, too polished.",gut feeling;language cues
+P02,5,"I asked for a video call and suddenly his camera was always broken.",video call as proof
+P02,6,"Then he needed money for a flight ticket. That was the end.",money request
+P02,7,"I didn't want to ask for a video call earlier because it might look like I don't trust him.",video call as proof;fear of offending
+P03,8,"Strange grammar in a message from a 'German engineer' made me check his LinkedIn.",language cues;cross-platform check
+P03,9,"His LinkedIn had three connections and was created last month.",cross-platform check
+P03,10,"We moved to WhatsApp quickly, which is normal for me, so I didn't think about it.",moving to messenger
+P04,11,"I never search people. If my feeling is good, I trust it.",gut feeling
+P04,12,"She asked me to buy gift cards for her sick mother. I knew then.",money request;gut feeling
+P04,13,"I would never ask someone to prove who they are, that is insulting where I come from.",fear of offending

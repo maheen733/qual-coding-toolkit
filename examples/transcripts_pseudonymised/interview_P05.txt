@@ -1,0 +1,6 @@
+Interviewer: Can you introduce yourself?
+P05: Sure, I'm P05, I work at [EMPLOYER] in Stuttgart.
+Interviewer: How did you meet the person you mentioned?
+P05: On a dating app. [PARTNER] wrote first. Later he gave me his number, [PHONE], and his e-mail [EMAIL].
+Interviewer: Did you check who he was?
+P05: Not at first. It was 2023 and I was new in the city.

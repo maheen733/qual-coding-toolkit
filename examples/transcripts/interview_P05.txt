@@ -1,0 +1,6 @@
+Interviewer: Can you introduce yourself?
+Lena Hoffmann: Sure, I'm Lena, I work at Bosch in Stuttgart.
+Interviewer: How did you meet the person you mentioned?
+Lena: On a dating app. Jonas wrote first. Later he gave me his number, +49 151 2345 6789, and his e-mail jonas.k@example.com.
+Interviewer: Did you check who he was?
+Lena: Not at first. It was 2023 and I was new in the city.

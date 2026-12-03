@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qualcode"
+version = "1.0.0"
+description = "Small helpers for qualitative interview analysis: pseudonymisation, code and theme summaries, co-occurrence and quote reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+qualcode = "qualcode.cli:main"
+
+[tool.setuptools]
+packages = ["qualcode"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

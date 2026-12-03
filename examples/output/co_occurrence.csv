@@ -1,0 +1,9 @@
+code,cross-platform check,fear of offending,gut feeling,language cues,money request,moving to messenger,reverse image search,video call as proof
+cross-platform check,3,1,0,1,0,0,0,0
+fear of offending,1,3,0,0,0,0,0,1
+gut feeling,0,0,4,1,1,1,0,0
+language cues,1,0,1,2,0,0,0,0
+money request,0,0,1,0,2,0,0,0
+moving to messenger,0,0,1,0,0,2,0,0
+reverse image search,0,0,0,0,0,0,1,0
+video call as proof,0,1,0,0,0,0,0,2
